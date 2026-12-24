@@ -29,7 +29,7 @@ Authors: Bushra  Althaqafi, Dhai Alqahtani, Najaa Almeflahi.
 
 Requirements: Python 3 with `numpy`, `pandas`, `scikit-learn`.
 
-
+```
 # put all files in one folder, then:
 python baseline_fixed.py
 python evaluate_rephrasing.py train_fixed.csv rephrased_test_zero_few_reviewed.csv 1000
