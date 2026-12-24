@@ -35,7 +35,6 @@ python baseline_fixed.py
 python evaluate_rephrasing.py train_fixed.csv rephrased_test_zero_few_reviewed.csv 1000
 ```
 
-The scripts print the results and save them as CSV files in the same folder (`original_baseline_metrics_fixed.csv`, `eval_metrics.csv`, `eval_drops.csv`, `eval_mlp_seeds.csv`).
 
 ## About the rewrites
 
