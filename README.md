@@ -1,7 +1,7 @@
 # Robustness of Phishing Detectors to LLM Rephrasing: Arabic vs. English
 
-Code and data for the CS6104 (Research Methods in AI) course paper, Umm Al-Qura University.
-Authors: Bushra Hussain Althaqafi, Dhai Alqahtani, Najaa Almeflahi.
+Code and data for the CS6104 (Research Methods in AI)  Umm Al-Qura University.
+Authors: Bushra  Althaqafi, Dhai Alqahtani, Najaa Almeflahi.
 
 ## What this project tests
 
