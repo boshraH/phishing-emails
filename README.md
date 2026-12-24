@@ -48,7 +48,3 @@ https://www.kaggle.com/datasets/saidasalloum/englisharabic-phishing-email-corpus
 
 License: CC BY-NC-SA 4.0. We used it for non-commercial academic research only, and the files here keep the same license. The emails come from public corpora and may contain names or contact details; use them only for research on phishing detection.
 
-## Limitations (short)
-
-Only 30 phishing test emails (one email = 3.33 points of recall), one rewriting model and one pass, translated (not native) Arabic, default TF-IDF without Arabic-specific tokenization. See Section 6 of the paper.
-
